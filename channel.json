@@ -1,17 +1,22 @@
 {
-  "updated": "2026-11-28T10:45:34-03:00",
+  "updated": "2026-11-28T19:38:13-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Final Fantasy X-X2 HD Remaster", "preco": 151.0, "loja": "Mercado Livre", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15272"},
-    {"t": "Minecraft", "preco": 129.0, "loja": "Kabum!", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15275"},
-    {"t": "Disney Afternoon Collection", "preco": 180.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15278"},
-    {"t": "Pokémon TCG: 30th Celebration - Booster Bundle PT-BR", "preco": 199.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15281"},
-    {"t": "Fire Emblem Fortune's Weave: Dagdan Collection", "preco": 1199.0, "loja": "Mercado Livre", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15284"},
-    {"t": "Super Mario RPG", "preco": 221.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15287"},
-    {"t": "Super Mario RPG", "preco": 221.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15288"},
-    {"t": "Ministry of Broadcast", "preco": 108.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15289"},
     {"t": "The Legend Of Zelda: Ocarina Of Time - Edição padrão", "preco": 370.0, "loja": "Mercado Livre", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15290"},
     {"t": "Harvest Moon: The Winds of Anthos Complete", "preco": 173.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15291"},
-    {"t": "BGuilty Gear Strive", "preco": 185.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15292"}
+    {"t": "BGuilty Gear Strive", "preco": 185.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15292"},
+    {"t": "The House of the Dead Remake", "preco": 128.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15293"},
+    {"t": "EA Sports FC 27", "preco": 186.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15294"},
+    {"t": "Cartão Nintendo Switch 2 Samsung microSD Express 256 GB", "preco": 339.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15295"},
+    {"t": "My Universe - Pet Clinic: Cats & Dogs", "preco": 119.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15296"},
+    {"t": "Metroid Ravenous", "preco": 368.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15299"},
+    {"t": "Little Nightmares II", "preco": 141.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15301"},
+    {"t": "Survival Kids", "preco": 204.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15303"},
+    {"t": "Everybody 1-2 Switch", "preco": 154.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15305"},
+    {"t": "Disney Afternoon Collection", "preco": 180.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15306"},
+    {"t": "High on Life 2", "preco": 169.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15307"},
+    {"t": "Disney Afternoon Collection", "preco": 190.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15308"},
+    {"t": "Hitman: World of Assassination Signature Edition", "preco": 184.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15309"},
+    {"t": "Cronos", "preco": 165.0, "loja": "Amazon", "d": "2026-11-28", "url": "https://t.me/nintendobarato/15310"}
   ]
 }
