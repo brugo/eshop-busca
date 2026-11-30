@@ -1,14 +1,7 @@
 {
-  "updated": "2026-11-30T00:52:51-03:00",
+  "updated": "2026-11-30T13:21:50-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Resident Evil Requiem", "preco": 222.0, "loja": "Mercado Livre", "d": "2026-11-29", "url": "https://t.me/nintendobarato/15345"},
-    {"t": "Disney Afternoon Collection", "preco": 174.0, "loja": "Amazon", "d": "2026-11-29", "url": "https://t.me/nintendobarato/15347"},
-    {"t": "Câmera Nintendo Switch 2", "preco": 236.0, "loja": "Amazon", "d": "2026-11-29", "url": "https://t.me/nintendobarato/15348"},
-    {"t": "Sonic Racing: CrossWorlds Year One Edition", "preco": 316.0, "loja": "Amazon", "d": "2026-11-29", "url": "https://t.me/nintendobarato/15349"},
-    {"t": "Câmera Para Nintendo Switch 2 Piranha Plant", "preco": 240.0, "loja": "Amazon", "d": "2026-11-29", "url": "https://t.me/nintendobarato/15350"},
-    {"t": "Castlevania: Belmont's Curse", "preco": 210.0, "loja": "Amazon", "d": "2026-11-29", "url": "https://t.me/nintendobarato/15351"},
-    {"t": "No Straight Roads", "preco": 124.0, "loja": "Amazon", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15352"},
     {"t": "The Legend of Zelda: Breath of the Wild", "preco": 289.0, "loja": "Amazon", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15353"},
     {"t": "Super Mario Bros. Wonder", "preco": 256.0, "loja": "Amazon", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15354"},
     {"t": "DAEMON X MACHINA TITANIC SCION", "preco": 230.0, "loja": "Amazon", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15355"},
@@ -16,6 +9,12 @@
     {"t": "Joy-Con 2 Azul e Vermelho Claro.", "preco": 348.0, "loja": "Shopee", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15359"},
     {"t": "Dispatch Nintendo Switch 2 Edition Deluxe Edition", "preco": 275.0, "loja": "Shopee", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15360"},
     {"t": "Micro SD Express 256GB (ideal ao Switch 2)", "preco": 320.0, "loja": "Shopee", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15363"},
-    {"t": "Assassins Creed Shadows", "preco": 161.0, "loja": "Shopee", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15365"}
+    {"t": "Assassins Creed Shadows", "preco": 161.0, "loja": "Shopee", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15365"},
+    {"t": "Bravely Default: Flying Fairy HD Remaster", "preco": 224.0, "loja": "Mercado Livre", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15367"},
+    {"t": "Tomodachi Life: Living the Dream", "preco": 249.0, "loja": "Amazon", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15369"},
+    {"t": "Case Slim Power A Super Mario para Switch 2", "preco": 166.0, "loja": "Amazon", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15371"},
+    {"t": "Tales Of Graces F Remastered", "preco": 127.0, "loja": "Mercado Livre", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15372"},
+    {"t": "Trails in The Sky 1st Chapter", "preco": 199.0, "loja": "Mercado Livre", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15373"},
+    {"t": "Dragon's Dogma: Dark Arisen", "preco": 189.0, "loja": "Mercado Livre", "d": "2026-11-30", "url": "https://t.me/nintendobarato/15374"}
   ]
 }
