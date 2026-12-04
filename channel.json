@@ -1,13 +1,7 @@
 {
-  "updated": "2026-12-04T06:03:33-03:00",
+  "updated": "2026-12-04T16:30:29-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Celestia Chain of Fate", "preco": 183.0, "loja": "Amazon", "d": "2026-12-03", "url": "https://t.me/nintendobarato/15486"},
-    {"t": "Disney Afternoon Collection", "preco": 189.0, "loja": "Amazon", "d": "2026-12-03", "url": "https://t.me/nintendobarato/15487"},
-    {"t": "Shining Resonance Refrain", "preco": 196.0, "loja": "Amazon", "d": "2026-12-03", "url": "https://t.me/nintendobarato/15488"},
-    {"t": "Yu-Gi-Oh! Rush Duel Saikyou Battle Royale (Japanese)", "preco": 200.0, "loja": "Amazon", "d": "2026-12-03", "url": "https://t.me/nintendobarato/15489"},
-    {"t": "Yoshi And The Mysterious Book", "preco": 281.0, "loja": "Mercado Livre", "d": "2026-12-03", "url": "https://t.me/nintendobarato/15490"},
-    {"t": "The Legend Of Zelda Ocarina Of Time (Capa Padrão)", "preco": 369.0, "loja": "Mercado Livre", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-03", "url": "https://t.me/nintendobarato/15492"},
     {"t": "Atari Flashback Classics", "preco": 170.0, "loja": "Amazon", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15493"},
     {"t": "DC Justice League Cosmic Chaos", "preco": 136.0, "loja": "Amazon", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15494"},
     {"t": "ARK: Survival Evolved", "preco": 240.0, "loja": "Amazon", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15495"},
@@ -18,6 +12,12 @@
     {"t": "No More Heroes 3", "preco": 251.0, "loja": "Amazon", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15500"},
     {"t": "Barbie Dreamhouse Adventures", "preco": 162.0, "loja": "Amazon", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15501"},
     {"t": "Super Meat Boy Forever", "preco": 198.0, "loja": "Amazon", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15502"},
-    {"t": "Persona 5 Tactica", "preco": 105.0, "loja": "Amazon", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15503"}
+    {"t": "Persona 5 Tactica", "preco": 105.0, "loja": "Amazon", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15503"},
+    {"t": "Final Fantasy VII Rebirth", "preco": 210.0, "loja": "Amazon", "meu": "FINAL FANTASY VII REBIRTH", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15506"},
+    {"t": "Pokémon TCG: Mega Evolution—Delta Reign Elite Trainer Box", "preco": 388.0, "loja": "Amazon", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15507"},
+    {"t": "Collection of Mana Standard Edition - Nintendo Switch", "preco": 159.99, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15508"},
+    {"t": "Monster Hunter Stories Collection", "preco": 189.99, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15509"},
+    {"t": "Super Mario Party Jamboree Switch 2 Mídia Física", "preco": 489.0, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15511"},
+    {"t": "Looney Tunes: Wacky World Of Sports", "preco": 139.0, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15513"}
   ]
 }
