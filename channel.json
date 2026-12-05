@@ -1,22 +1,24 @@
 {
-  "updated": "2026-12-05T00:57:04-03:00",
+  "updated": "2026-12-05T10:55:01-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Looney Tunes: Wacky World Of Sports", "preco": 139.0, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15513"},
-    {"t": "Catherine: Full Body", "preco": 199.0, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15516"},
-    {"t": "The Bridge Curse 2 The Extrication", "preco": 193.0, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15517"},
-    {"t": "Hollow Knight", "preco": 242.0, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15518"},
-    {"t": "Ea Sports Fc 26", "preco": 169.0, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15519"},
-    {"t": "Terminator 2d No Fate Day One Edition", "preco": 290.0, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15520"},
-    {"t": "Persona 5 Tactica", "preco": 109.0, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15521"},
-    {"t": "Animal Crossing New Horizons", "preco": 439.0, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15522"},
-    {"t": "Metroid Ravenous", "preco": 387.0, "loja": "Amazon", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15524"},
-    {"t": "Nickelodeon Extreme Tennis Next!", "preco": 145.0, "loja": "Mercado Livre", "d": "2026-12-04", "url": "https://t.me/nintendobarato/15525"},
     {"t": "Dead Cells Action Game Of The Year", "preco": 164.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15527"},
     {"t": "Fishing Star World Tour", "preco": 139.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15528"},
     {"t": "Goodnight Universe", "preco": 139.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15529"},
     {"t": "Rayman Legends Definitive Edition", "preco": 149.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15530"},
     {"t": "Tales Of Graces F Remastered", "preco": 149.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15531"},
-    {"t": "Digimon Story: Cyber Sleuth Complete Edition", "preco": 179.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15532"}
+    {"t": "Digimon Story: Cyber Sleuth Complete Edition", "preco": 179.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15532"},
+    {"t": "Pikmin 4 + Dandori Academy", "preco": 399.0, "loja": "Amazon", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15533"},
+    {"t": "Dragon Quest Monster: The Withered World - Nintendo Switch 2", "preco": 307.0, "loja": "Amazon", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15534"},
+    {"t": "The Diofield Chronicle", "preco": 139.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15535"},
+    {"t": "The Legend Of Zelda Ocarina Of Time (Capa Padrão)", "preco": 365.0, "loja": "Mercado Livre", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15537"},
+    {"t": "Câmera Piranha Plant - Nintendo Switch 2", "preco": 199.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15538"},
+    {"t": "Star Wars Outlaws Gold Edition", "preco": 189.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15539"},
+    {"t": "Câmera Piranha Plant - Nintendo Switch 2", "preco": 183.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15540"},
+    {"t": "The Legend of Zelda: Breath of the Wild", "preco": 318.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15541"},
+    {"t": "Dragon Quest XI S: Echoes of an Elusive Age", "preco": 254.0, "loja": "Amazon", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15542"},
+    {"t": "Catherine: Full Body", "preco": 183.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15544"},
+    {"t": "Collection of Mana Standard Edition", "preco": 169.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15545"},
+    {"t": "Spyro Reignited Trilogy", "preco": 189.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15546"}
   ]
 }
