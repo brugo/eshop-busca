@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T10:55:00-03:00",
-  "total": 2640,
+  "updated": "2026-12-05T19:53:01-03:00",
+  "total": 2664,
   "games": [
     {"n": "Doki Doki Literature Club Plus!", "id": "70010000042151", "p": "SW", "s": "doki-doki-literature-club-plus-switch", "reg": 52.99, "cur": 37.09, "pct": 30, "ends": "2026-12-18T07:59:59Z", "rank": 272, "meu": false, "img": "switch/70010000042151/cfef7634adfd013fc6429f00e0284ddef85c0f857ed5da8d319710cbc249cac3"},
     {"n": "LEGO® CITY Undercover", "id": "70010000000187", "p": "SW", "s": "lego-city-undercover-switch", "reg": 149.99, "cur": 22.49, "pct": 85, "ends": "2026-12-31T07:59:59Z", "rank": 349, "meu": false, "img": "switch/70010000000187/69473ec5d3b15f6f199681f79e79934c8b9b9398dfdf55603622dbe855fe33a5"},
