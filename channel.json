@@ -1,10 +1,7 @@
 {
-  "updated": "2026-12-05T19:53:02-03:00",
+  "updated": "2026-12-06T00:36:12-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Catherine: Full Body", "preco": 183.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15544"},
-    {"t": "Collection of Mana Standard Edition", "preco": 169.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15545"},
-    {"t": "Spyro Reignited Trilogy", "preco": 189.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15546"},
     {"t": "The Legend of Zelda: Ocarina of Time (Capa Foil Limitada)", "preco": 373.0, "loja": "Amazon", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15548"},
     {"t": "The Diofield Chronicle", "preco": 139.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15549"},
     {"t": "Cuphead", "preco": 183.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15550"},
@@ -17,6 +14,10 @@
     {"t": "Bluey Gnome Plush Bundle", "preco": 275.0, "loja": "Amazon", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15557"},
     {"t": "Stardew Valley", "preco": 183.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15558"},
     {"t": "World War Z", "preco": 209.0, "loja": "Amazon", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15560"},
-    {"t": "Cartão Nintendo Switch 2 Samsung microSD Express 256 GB", "preco": 369.0, "loja": "Amazon", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15562"}
+    {"t": "Cartão Nintendo Switch 2 Samsung microSD Express 256 GB", "preco": 369.0, "loja": "Amazon", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15562"},
+    {"t": "Yakuza 0 - Director's Cut", "preco": 177.0, "loja": "Amazon", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15563"},
+    {"t": "Hotel Transylvania 3 Monsters Overboard", "preco": 183.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15564"},
+    {"t": "Hela: Harmony Edition", "preco": 299.0, "loja": "Amazon", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15565"},
+    {"t": "Strange Horticulture and Strange Antiquities", "preco": 235.0, "loja": "Amazon", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15566"}
   ]
 }
