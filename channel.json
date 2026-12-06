@@ -1,11 +1,7 @@
 {
-  "updated": "2026-12-06T00:36:12-03:00",
+  "updated": "2026-12-06T11:03:15-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "The Legend of Zelda: Ocarina of Time (Capa Foil Limitada)", "preco": 373.0, "loja": "Amazon", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15548"},
-    {"t": "The Diofield Chronicle", "preco": 139.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15549"},
-    {"t": "Cuphead", "preco": 183.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15550"},
-    {"t": "Goodnight Universe", "preco": 139.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15551"},
     {"t": "Sonic Racing: CrossWorlds", "preco": 245.0, "loja": "Amazon", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15552"},
     {"t": "Lego Harry Potter Collection", "preco": 358.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15553"},
     {"t": "The Rogue Prince Of Persia", "preco": 183.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15554"},
@@ -18,6 +14,10 @@
     {"t": "Yakuza 0 - Director's Cut", "preco": 177.0, "loja": "Amazon", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15563"},
     {"t": "Hotel Transylvania 3 Monsters Overboard", "preco": 183.0, "loja": "Mercado Livre", "d": "2026-12-05", "url": "https://t.me/nintendobarato/15564"},
     {"t": "Hela: Harmony Edition", "preco": 299.0, "loja": "Amazon", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15565"},
-    {"t": "Strange Horticulture and Strange Antiquities", "preco": 235.0, "loja": "Amazon", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15566"}
+    {"t": "Strange Horticulture and Strange Antiquities", "preco": 235.0, "loja": "Amazon", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15566"},
+    {"t": "Persona 5 Tactica", "preco": 109.0, "loja": "Mercado Livre", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15567"},
+    {"t": "Nickelodeon Extreme Tennis Next!", "preco": 145.0, "loja": "Mercado Livre", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15568"},
+    {"t": "Super Mario Bros. Wonder", "preco": 286.0, "loja": "Amazon", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15570"},
+    {"t": "Tales Of Graces F Remastered", "preco": 149.0, "loja": "Mercado Livre", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15571"}
   ]
 }
