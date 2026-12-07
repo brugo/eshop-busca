@@ -1,10 +1,7 @@
 {
-  "updated": "2026-12-07T01:03:46-03:00",
+  "updated": "2026-12-07T13:29:42-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Octopath Traveler II", "preco": 297.0, "loja": "Amazon", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15585"},
-    {"t": "Dragon Quest VII Reimagined", "preco": 236.0, "loja": "Amazon", "meu": "DRAGON QUEST VII Reimagined", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15586"},
-    {"t": "Puyo Puyo Tetris 2S", "preco": 184.0, "loja": "Amazon", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15587"},
     {"t": "Dreadout 2", "preco": 299.0, "loja": "Mercado Livre", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15588"},
     {"t": "AI The Somnium Files Nirvana Initiative", "preco": 214.0, "loja": "Amazon", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15589"},
     {"t": "Tchia Oleti Edition", "preco": 119.0, "loja": "Amazon", "d": "2026-12-06", "url": "https://t.me/nintendobarato/15590"},
@@ -19,6 +16,9 @@
     {"t": "Cyberpunk 2077 Ultimate Edition", "preco": 369.0, "loja": "Magalu", "d": "2026-12-07", "url": "https://t.me/nintendobarato/15601"},
     {"t": "Cyberpunk 2077 Ultimate Edition", "preco": 367.0, "loja": "Mercado Livre", "d": "2026-12-07", "url": "https://t.me/nintendobarato/15602"},
     {"t": "Cyberpunk 2077 Ultimate Edition", "preco": 399.0, "loja": "Mercado Livre", "d": "2026-12-07", "url": "https://t.me/nintendobarato/15603"},
-    {"t": "Little Nightmares III", "preco": 164.0, "loja": "Amazon", "d": "2026-12-07", "url": "https://t.me/nintendobarato/15604"}
+    {"t": "Little Nightmares III", "preco": 164.0, "loja": "Amazon", "d": "2026-12-07", "url": "https://t.me/nintendobarato/15604"},
+    {"t": "Kingdom Hearts: Collection [I-III]", "preco": 299.0, "loja": "Amazon", "d": "2026-12-07", "url": "https://t.me/nintendobarato/15605"},
+    {"t": "Cyberpunk 2077 Ultimate Edition", "preco": 339.0, "loja": "Mercado Livre", "d": "2026-12-07", "url": "https://t.me/nintendobarato/15606"},
+    {"t": "Lies Of P Complete Edition", "preco": 450.0, "loja": "Mercado Livre", "d": "2026-12-07", "url": "https://t.me/nintendobarato/15607"}
   ]
 }
