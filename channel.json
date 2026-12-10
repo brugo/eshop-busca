@@ -1,21 +1,20 @@
 {
-  "updated": "2026-12-09T04:18:03-03:00",
+  "updated": "2026-12-09T22:10:57-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Sifu", "preco": 189.0, "loja": "Mercado Livre", "d": "2026-12-08", "url": "https://t.me/nintendobarato/15650"},
-    {"t": "Final Fantasy VII Rebirth", "preco": 216.0, "loja": "Amazon", "meu": "FINAL FANTASY VII REBIRTH", "d": "2026-12-08", "url": "https://t.me/nintendobarato/15651"},
-    {"t": "Monster Hunter Stories 2: Wings Of Ruin", "preco": 179.0, "loja": "Mercado Livre", "d": "2026-12-08", "url": "https://t.me/nintendobarato/15652"},
-    {"t": "The Karate Kid Street Rumble", "preco": 139.0, "loja": "Mercado Livre", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15654"},
-    {"t": "Disney Afternoon Collection", "preco": 189.0, "loja": "Amazon", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15655"},
-    {"t": "Tales of Xillia Remastered", "preco": 199.0, "loja": "Mercado Livre", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15656"},
-    {"t": "Super Bomberman R", "preco": 169.0, "loja": "Mercado Livre", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15657"},
-    {"t": "Sonic X Shadow Generations", "preco": 189.0, "loja": "Mercado Livre", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15658"},
-    {"t": "Goodnight Universe", "preco": 139.0, "loja": "Mercado Livre", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15659"},
-    {"t": "Turok Trilogy", "preco": 189.0, "loja": "Mercado Livre", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15660"},
-    {"t": "Teenage Mutant Ninja Turtles: Mutants Unleashed", "preco": 154.0, "loja": "Amazon", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15661"},
-    {"t": "Chicken Run - Eggstraction", "preco": 134.0, "loja": "Amazon", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15662"},
-    {"t": "Sid Meier's Civilization VII", "preco": 337.65, "loja": "Amazon", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15663"},
-    {"t": "The Disney Afternoon Collection", "preco": 187.0, "loja": "Mercado Livre", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15666"},
-    {"t": "Catherine: Full Body", "preco": 159.0, "loja": "Mercado Livre", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15667"}
+    {"t": "Pokémon TCG - 18 Boosters", "preco": 199.0, "d": "2026-12-09", "url": "https://t.me/nintendobarato/15678"},
+    {"t": "Shin Megami Tensei V: Vengeance", "preco": 189.0, "loja": "Mercado Livre", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15679"},
+    {"t": "Final Fantasy IX", "preco": 158.0, "loja": "Kabum!", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15682"},
+    {"t": "Câmera Nintendo para Nintendo Switch 2", "preco": 166.0, "loja": "Kabum!", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15683"},
+    {"t": "Monster Jam Showdown", "preco": 104.0, "loja": "Kabum!", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15684"},
+    {"t": "Life Is Strange: Double Exposure", "preco": 124.0, "loja": "Kabum!", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15685"},
+    {"t": "Disney Afternoon Collection", "preco": 189.0, "loja": "Amazon", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15687"},
+    {"t": "Stray", "preco": 174.0, "loja": "Amazon", "d": "2026-12-09", "url": "https://t.me/nintendobarato/15688"},
+    {"t": "The Legend of Zelda: Ocarina of Time (Capa Foil)", "preco": 378.0, "loja": "Shopee", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-10", "url": "https://t.me/nintendobarato/15690"},
+    {"t": "PAW Patrol Rescue Wheels: Championship", "preco": 146.0, "loja": "Amazon", "d": "2026-12-10", "url": "https://t.me/nintendobarato/15692"},
+    {"t": "Assassins Creed Shadows", "preco": 161.0, "loja": "Shopee", "d": "2026-12-10", "url": "https://t.me/nintendobarato/15694"},
+    {"t": "Gabby'S Dollhouse: Ready To Party", "preco": 144.0, "loja": "Amazon", "d": "2026-12-10", "url": "https://t.me/nintendobarato/15695"},
+    {"t": "Fitness Circuit", "preco": 246.0, "loja": "Amazon", "d": "2026-12-10", "url": "https://t.me/nintendobarato/15696"},
+    {"t": "Edição Heroland-Knowble", "preco": 155.0, "loja": "Amazon", "d": "2026-12-10", "url": "https://t.me/nintendobarato/15697"}
   ]
 }
