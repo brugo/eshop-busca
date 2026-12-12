@@ -1,18 +1,11 @@
 {
-  "updated": "2026-12-11T08:50:50-03:00",
+  "updated": "2026-12-12T05:30:15-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Yoshi and the Mysterious Book", "preco": 305.0, "loja": "Amazon", "d": "2026-12-11", "url": "https://t.me/nintendobarato/15721"},
-    {"t": "Super Mario Galaxy + Super Mario Galaxy 2", "preco": 244.0, "loja": "Amazon", "d": "2026-12-11", "url": "https://t.me/nintendobarato/15723"},
-    {"t": "Resident Evil Generation Pack", "preco": 436.0, "loja": "Amazon", "d": "2026-12-11", "url": "https://t.me/nintendobarato/15724"},
-    {"t": "Monster Hunter Stories 3 Twisted Reflection", "preco": 213.0, "loja": "Amazon", "meu": "Monster Hunter Stories 3: Twisted Reflection", "d": "2026-12-11", "url": "https://t.me/nintendobarato/15725"},
-    {"t": "Mega Man Star Force Legacy Collection", "preco": 123.0, "loja": "Amazon", "d": "2026-12-11", "url": "https://t.me/nintendobarato/15726"},
-    {"t": "Orbitals", "preco": 256.0, "loja": "Amazon", "d": "2026-12-11", "url": "https://t.me/nintendobarato/15727"},
-    {"t": "Super Mario 3D World + Bowser's Fury", "preco": 244.0, "loja": "Kabum", "d": "2026-12-11", "url": "https://t.me/nintendobarato/15729"},
-    {"t": "Final Fantasy Resonance", "preco": 248.0, "d": "2026-12-11", "url": "https://t.me/nintendobarato/15730"},
-    {"t": "Resident Evil Requiem", "preco": 248.0, "loja": "Amazon", "d": "2026-12-11", "url": "https://t.me/nintendobarato/15731"},
-    {"t": "The Legend of Zelda: Ocarina of Time (Capa Normal)", "preco": 351.0, "loja": "Kabum!", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-11", "url": "https://t.me/nintendobarato/15732"},
-    {"t": "Attack On Titan 3 (Pré-venda)", "preco": 389.0, "loja": "Mercado Livre", "d": "2026-12-11", "url": "https://t.me/nintendobarato/15735"},
-    {"t": "Metal Gear Solid Master Collection Vol 2", "preco": 197.0, "loja": "Mercado Livre", "d": "2026-12-11", "url": "https://t.me/nintendobarato/15737"}
+    {"t": "Splatoon Raiders", "preco": 288.0, "loja": "Mercado Livre", "d": "2026-12-12", "url": "https://t.me/nintendobarato/15776"},
+    {"t": "Onimusha: Way Of The Sword", "preco": 264.0, "loja": "Mercado Livre", "d": "2026-12-12", "url": "https://t.me/nintendobarato/15777"},
+    {"t": "The Legend Of Zelda: Tears of Kingdom", "preco": 278.0, "loja": "Mercado Livre", "d": "2026-12-12", "url": "https://t.me/nintendobarato/15778"},
+    {"t": "Super Mario Bros. Wonder", "preco": 251.0, "loja": "Mercado Livre", "d": "2026-12-12", "url": "https://t.me/nintendobarato/15779"},
+    {"t": "Octopath Traveler", "preco": 174.0, "loja": "Amazon", "d": "2026-12-12", "url": "https://t.me/nintendobarato/15781"}
   ]
 }
