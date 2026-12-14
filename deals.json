@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T16:37:02-03:00",
-  "total": 3381,
+  "updated": "2026-12-14T07:19:59-03:00",
+  "total": 3316,
   "games": [
     {"n": "Pirates: All Aboard!", "id": "70010000006662", "p": "SW", "s": "pirates-all-aboard-switch", "reg": 29.99, "cur": 11.99, "pct": 60, "ends": "2027-01-06T07:59:59Z", "rank": 58, "meu": false, "img": "switch/70010000006662/5d4a70ddbb00fe1e1b432f65454006689305a6842561aec9d17d3c3cf02f183d"},
     {"n": "Resident Evil Requiem", "id": "70010000101675", "p": "SW2", "s": "resident-evil-requiem-switch-2", "reg": 339.0, "cur": 193.23, "pct": 43, "ends": "2027-01-02T07:59:59Z", "rank": 78, "meu": false, "img": "switch2/70010000101675/b7c59ded4fdfce429349bbc9eaf83beb37fb3363c178091cf44c7df2e7e6d985"},
@@ -47,6 +47,7 @@
     {"n": "Mouthwashing", "id": "70010000095445", "p": "SW", "s": "mouthwashing-switch", "reg": 41.99, "cur": 33.59, "pct": 20, "ends": "2027-01-01T07:59:59Z", "rank": 739, "meu": false, "img": "switch/70010000095445/18016ea7fb57e9e7d7257e8829cd9b64573c5011b541b6ea98f6d3c0ae05b2bc"},
     {"n": "PICROSS S+", "id": "70010000065386", "p": "SW", "s": "picross-s-plus-switch", "reg": 24.99, "cur": 19.99, "pct": 20, "ends": "2026-12-27T07:59:59Z", "rank": 763, "meu": false, "img": "switch/70010000065386/186e3304b0c7ad26ec7451f7264148b449690217f4c2cb018cf5e961d91829ac"},
     {"n": "Haste", "id": "70010000120763", "p": "SW2", "s": "haste-switch-2", "reg": 73.0, "cur": 58.4, "pct": 20, "ends": "2027-01-04T07:59:59Z", "rank": 769, "meu": false, "img": "switch2/70010000120763/ce908f47103e044c0fb9df20fe85e27fc4f4ee01b88683306ec5370ea3f3c005"},
+    {"n": "Disco Elysium - The Final Cut", "id": "70010000044922", "p": "SW", "s": "disco-elysium-the-final-cut-switch", "reg": 203.95, "cur": 50.98, "pct": 75, "ends": "2027-01-05T06:59:59Z", "rank": 770, "meu": false, "img": "switch/70010000044922/df5237749af09dda942147e22f49a0118b98fa7b5081cf53b31e1bd6530e7a23"},
     {"n": "ASTRONEER", "id": "70010000037336", "p": "SW", "s": "astroneer-switch", "reg": 88.99, "cur": 11.99, "pct": 87, "ends": "2027-01-06T07:59:59Z", "rank": 776, "meu": false, "img": "switch/70010000037336/27b7c212e9900ebbf3fba4c6cb0d0d137e7d0be05f86ab5a954bb7d161e7fb64"},
     {"n": "NARUTO SHIPPUDEN: Ultimate Ninja Storm Trilogy", "id": "70010000003311", "p": "SW", "s": "naruto-shippuden-ultimate-ninja-storm-trilogy-switch", "reg": 199.5, "cur": 69.82, "pct": 65, "ends": "2026-12-21T07:59:59Z", "rank": 785, "meu": false, "img": "switch/70010000003311/b91da4c53a0235fda339eb2511f9099cd20de6d3e23eec8fa81c6bfa9dbf12ba"},
     {"n": "Poppy Playtime: Capítulo 5", "id": "70010000114847", "p": "SW", "s": "poppy-playtime-chapter-5-switch", "reg": 133.5, "cur": 100.12, "pct": 25, "ends": "2027-01-02T16:59:59Z", "rank": 786, "meu": false, "img": "switch/70010000114847/e1ad1ff7df5b8e19eb7d93434fd0b2b003eadca051dfaf58ed003d8fee3f0efc"},
@@ -60,7 +61,6 @@
     {"n": "FATAL FRAME II: Crimson Butterfly REMAKE", "id": "70010000105942", "p": "SW2", "s": "fatal-frame-ii-crimson-butterfly-remake-switch-2", "reg": 286.0, "cur": 171.6, "pct": 40, "ends": "2026-12-22T07:59:59Z", "rank": 860, "meu": false, "img": "switch2/70010000105942/0c72a534282bbae5922a7abb9b0a9817b6b25ed9c5d9f5a3f7a9d688a657aa3c"},
     {"n": "CloverPit", "id": "70010000128976", "p": "SW2", "s": "cloverpit-switch-2", "reg": 32.99, "cur": 19.79, "pct": 40, "ends": "2027-01-09T07:59:59Z", "rank": 874, "meu": false, "img": "switch2/70010000128976/add19af4294e68f1209c8a72fdf04289bb2f047d7b507d84e037cde5bdf01705"},
     {"n": "Moonstone Island", "id": "70010000069094", "p": "SW", "s": "moonstone-island-switch", "reg": 74.95, "cur": 37.47, "pct": 50, "ends": "2027-01-01T16:59:59Z", "rank": 875, "meu": false, "img": "switch/70010000069094/3cec49477676460bd7187eedeffa6e347abea286d3d0f79b068d21f3a84aaa53"},
-    {"n": "Devil May Cry 5 Devil Hunter Edition", "id": "70010000113876", "p": "SW2", "s": "devil-may-cry-5-devil-hunter-edition-switch-2", "reg": 199.0, "cur": 149.25, "pct": 25, "ends": "2027-01-02T07:59:59Z", "rank": 877, "meu": false, "img": "switch2/70010000113876/77085af7307f826d96206e77052aa1927271397c04281965f7e4f6f2916a6063"},
-    {"n": "RollerCoaster Tycoon® Classic – Nintendo Switch™ 2 Edition", "id": "70010000127473", "p": "SW2", "s": "rollercoaster-tycoon-classic-nintendo-switch-2-edition-switch-2", "reg": 156.99, "cur": 102.04, "pct": 35, "ends": "2027-01-01T07:59:59Z", "rank": 904, "meu": false, "img": "switch2/70010000127473/3cb6c088f041c983d8c9fa942c5eb2bd6cc522e0820739fd57331ee9ba62c7a2"}
+    {"n": "Devil May Cry 5 Devil Hunter Edition", "id": "70010000113876", "p": "SW2", "s": "devil-may-cry-5-devil-hunter-edition-switch-2", "reg": 199.0, "cur": 149.25, "pct": 25, "ends": "2027-01-02T07:59:59Z", "rank": 877, "meu": false, "img": "switch2/70010000113876/77085af7307f826d96206e77052aa1927271397c04281965f7e4f6f2916a6063"}
   ]
 }
