@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T17:51:41-03:00",
-  "total": 4707,
+  "updated": "2026-12-17T22:51:00-03:00",
+  "total": 4713,
   "games": [
     {"n": "Pirates: All Aboard!", "id": "70010000006662", "p": "SW", "s": "pirates-all-aboard-switch", "reg": 29.99, "cur": 11.99, "pct": 60, "ends": "2027-01-06T07:59:59Z", "rank": 61, "meu": false, "img": "switch/70010000006662/5d4a70ddbb00fe1e1b432f65454006689305a6842561aec9d17d3c3cf02f183d"},
     {"n": "Resident Evil Requiem", "id": "70010000101675", "p": "SW2", "s": "resident-evil-requiem-switch-2", "reg": 339.0, "cur": 193.23, "pct": 43, "ends": "2027-01-02T07:59:59Z", "rank": 74, "meu": false, "img": "switch2/70010000101675/b7c59ded4fdfce429349bbc9eaf83beb37fb3363c178091cf44c7df2e7e6d985"},

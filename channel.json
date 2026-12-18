@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-17T17:51:42-03:00",
+  "updated": "2026-12-17T22:51:01-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Yakuza Kiwami 3 & Dark Ties", "preco": 213.0, "loja": "Amazon", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15941"},
-    {"t": "Nintendo Switch Pro Controller", "preco": 266.0, "loja": "Mercado Livre", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15942"},
-    {"t": "The Legend of Zelda: Ocarina of Time (Capa Padrão)", "preco": 349.0, "loja": "Shopee", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15944"},
-    {"t": "LEGO Horizon Adventures", "preco": 134.0, "loja": "Mercado Livre", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15946"},
-    {"t": "Harvestella", "preco": 152.0, "loja": "Mercado Livre", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15947"},
     {"t": "The Legend of Zelda: Ocarina of Time (Capa Normal)", "preco": 375.0, "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15948"},
     {"t": "Donkey Kong Bananza", "preco": 348.0, "loja": "Kabum", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15950"},
     {"t": "Super Mario Odyssey", "preco": 215.0, "loja": "Kabum", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15951"},
@@ -16,6 +11,12 @@
     {"t": "Donkey Kong Country Returns HD", "preco": 259.0, "loja": "Kabum", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15955"},
     {"t": "Pokémon TCG Reinado Delta - Box Treinador Avançado", "preco": 287.0, "loja": "Mercado Livre", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15957"},
     {"t": "Tomodachi Life: Living the Dream", "preco": 265.0, "loja": "Amazon", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15959"},
-    {"t": "Hot Wheels: Infinite Rush", "preco": 249.0, "loja": "Amazon", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15960"}
+    {"t": "Hot Wheels: Infinite Rush", "preco": 249.0, "loja": "Amazon", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15960"},
+    {"t": "JSAUX Capa com Grip para Nintendo Switch 2", "preco": 227.0, "loja": "Amazon", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15961"},
+    {"t": "Resident Evil Generation Pack", "preco": 484.0, "loja": "Amazon", "d": "2026-12-17", "url": "https://t.me/nintendobarato/15963"},
+    {"t": "Monster Jam Showdown", "preco": 141.0, "loja": "Kabum!", "d": "2026-12-18", "url": "https://t.me/nintendobarato/15964"},
+    {"t": "Kraken Odyssey", "preco": 106.0, "loja": "Mercado Livre", "d": "2026-12-18", "url": "https://t.me/nintendobarato/15965"},
+    {"t": "Life Is Strange: Double Exposure", "preco": 174.0, "loja": "Kabum!", "d": "2026-12-18", "url": "https://t.me/nintendobarato/15966"},
+    {"t": "Resident Evil Requiem", "preco": 260.0, "loja": "Kabum!", "d": "2026-12-18", "url": "https://t.me/nintendobarato/15967"}
   ]
 }
