@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T07:52:09-03:00",
-  "total": 4993,
+  "updated": "2026-12-18T13:32:14-03:00",
+  "total": 4999,
   "games": [
     {"n": "Among Us", "id": "70010000036098", "p": "SW", "s": "among-us-switch", "reg": 18.5, "cur": 11.99, "pct": 35, "ends": "2027-01-08T23:59:59Z", "rank": 33, "meu": false, "img": "switch/70010000036098/758ab0b61205081da2466386940752c70e0e5ea43bd39e8b9b13eaa455c69b7e"},
     {"n": "Pirates: All Aboard!", "id": "70010000006662", "p": "SW", "s": "pirates-all-aboard-switch", "reg": 29.99, "cur": 11.99, "pct": 60, "ends": "2027-01-06T07:59:59Z", "rank": 61, "meu": false, "img": "switch/70010000006662/5d4a70ddbb00fe1e1b432f65454006689305a6842561aec9d17d3c3cf02f183d"},
