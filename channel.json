@@ -1,22 +1,21 @@
 {
-  "updated": "2026-12-20T17:22:10-03:00",
+  "updated": "2026-12-20T22:41:12-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Indiana Jones e o Grande Círculo", "preco": 373.0, "loja": "Amazon", "d": "2026-12-19", "url": "https://t.me/nintendobarato/16020"},
-    {"t": "Star Wars Outlaws Gold Edition", "preco": 149.0, "loja": "Mercado Livre", "d": "2026-12-19", "url": "https://t.me/nintendobarato/16021"},
-    {"t": "Almofada Turma do Mario MM.Bros", "preco": 29.0, "loja": "Amazon", "d": "2026-12-19", "url": "https://t.me/nintendobarato/16023"},
-    {"t": "Super Mario Galaxy e Super Mario Galaxy 2", "preco": 288.0, "loja": "Mercado Livre", "d": "2026-12-19", "url": "https://t.me/nintendobarato/16024"},
-    {"t": "The Legend Of Zelda: Ocarina Of Time (Capa Normal)", "preco": 359.0, "loja": "Mercado Livre", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-19", "url": "https://t.me/nintendobarato/16025"},
-    {"t": "Case Nintendo Switch OLED e Lite", "preco": 42.0, "loja": "Amazon", "d": "2026-12-19", "url": "https://t.me/nintendobarato/16027"},
-    {"t": "Pacote com 2 controles de pistola para jogos de tiro", "preco": 144.0, "loja": "Amazon", "d": "2026-12-19", "url": "https://t.me/nintendobarato/16029"},
-    {"t": "Sunny, Pack de 3 Figuras Articuladas de 4\", Super Mario", "preco": 188.0, "loja": "Amazon", "d": "2026-12-19", "url": "https://t.me/nintendobarato/16030"},
-    {"t": "Case para Nintendo Switch Oled", "preco": 85.0, "loja": "Amazon", "d": "2026-12-19", "url": "https://t.me/nintendobarato/16031"},
-    {"t": "Super Mario Bros. Wonder Elephant Mario Plush, 10\"", "preco": 226.0, "loja": "Amazon", "d": "2026-12-19", "url": "https://t.me/nintendobarato/16032"},
-    {"t": "HEYSTOP Estojo Nintendo Switch 2, Kit 26 em 1", "preco": 351.0, "loja": "Amazon", "d": "2026-12-19", "url": "https://t.me/nintendobarato/16033"},
-    {"t": "Acessórios para Nintendo Switch, Conjunto de 10 acessórios esportivos", "preco": 150.0, "loja": "Amazon", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16034"},
     {"t": "Star Wars Outlaws Gold Edition", "preco": 161.0, "loja": "Shopee", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16035"},
     {"t": "Resident Evil Requiem", "preco": 260.0, "loja": "Amazon", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16036"},
     {"t": "Fantasia masculina de adulto Link Classic", "preco": 220.0, "loja": "Amazon", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16038"},
-    {"t": "LEGO Pokémon Arcanine", "preco": 577.0, "loja": "Amazon", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16039"}
+    {"t": "LEGO Pokémon Arcanine", "preco": 577.0, "loja": "Amazon", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16039"},
+    {"t": "Star Wars Outlaws Gold Edition", "preco": 149.0, "loja": "Mercado Livre", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16042"},
+    {"t": "Cyberpunk 2077 Ultimate", "preco": 357.0, "loja": "Mercado Livre", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16043"},
+    {"t": "Stage Tour + Kramer Wireless Guitar Bundle", "preco": 1739.0, "loja": "Mercado Livre", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16044"},
+    {"t": "Absolum", "preco": 179.0, "loja": "Mercado Livre", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16045"},
+    {"t": "The Legend Of Zelda: Ocarina Of Time - (Capa padrão)", "preco": 344.0, "loja": "Mercado Livre", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16046"},
+    {"t": "Super Mario Bros. Wonder + Meetup in Bellabel Park", "preco": 489.0, "loja": "Mercado Livre", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16047"},
+    {"t": "Pokemon Legends Z-a", "preco": 265.0, "loja": "Mercado Livre", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16048"},
+    {"t": "Super Bomberman R", "preco": 159.0, "loja": "Mercado Livre", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16049"},
+    {"t": "Super Bomberman R", "preco": 149.0, "loja": "Mercado Livre", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16051"},
+    {"t": "Goodnight Universe", "preco": 119.0, "loja": "Mercado Livre", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16052"},
+    {"t": "Assassin's Creed III Remastered", "preco": 129.0, "loja": "Mercado Livre", "d": "2026-12-20", "url": "https://t.me/nintendobarato/16053"}
   ]
 }
