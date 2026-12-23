@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-23T08:55:02-03:00",
+  "updated": "2026-12-23T18:41:48-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Cronos", "preco": 158.0, "loja": "Amazon", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16101"},
-    {"t": "Monitor Gamer Husky Boreal OLED 27", "preco": 2849.0, "loja": "Kabum!", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16102"},
-    {"t": "Harvest Moon The Winds Of Anthos", "preco": 137.0, "loja": "Amazon", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16103"},
-    {"t": "Case para Nintendo Switch 2", "preco": 56.0, "loja": "Amazon", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16105"},
-    {"t": "The Rogue Prince of Persia", "preco": 139.0, "loja": "Magalu", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16106"},
     {"t": "The Legend of Zelda: Ocarina of Time (Capa FOIL)", "preco": 443.0, "loja": "Amazon", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16108"},
     {"t": "Tomodachi Life: Living the Dream", "preco": 250.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16109"},
     {"t": "Sushi Striker: The Way of the Sushido", "preco": 88.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16110"},
@@ -16,6 +11,10 @@
     {"t": "Metroid Ravenous", "preco": 379.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16116"},
     {"t": "The Legend of Zelda Links Awakening", "preco": 275.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16117"},
     {"t": "Cyberpunk 2077 Ultimate Edition", "preco": 351.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16119"},
-    {"t": "Pokemon Legends Z-A", "preco": 256.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16120"}
+    {"t": "Pokemon Legends Z-A", "preco": 256.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16120"},
+    {"t": "The Legend of Zelda: Ocarina of Time (Capa FOIL)", "preco": 398.0, "loja": "Amazon", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16121"},
+    {"t": "Kit 2 Livros - A História dos Videogames", "preco": 99.0, "loja": "Mercado Livre", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16124"},
+    {"t": "The Legend Of Zelda: Skyward Sword HD", "preco": 524.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16126"},
+    {"t": "Pro Controller Nintendo Switch 2", "preco": 599.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16127"}
   ]
 }
