@@ -1,14 +1,7 @@
 {
-  "updated": "2026-12-22T23:59:10-03:00",
+  "updated": "2026-12-23T08:55:02-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Persona 5 Tactica", "preco": 84.0, "loja": "Mercado Livre", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16089"},
-    {"t": "Samba de Amigo: Party Central", "preco": 93.0, "loja": "Mercado Livre", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16090"},
-    {"t": "Persona 3 Reload", "preco": 269.0, "loja": "Mercado Livre", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16091"},
-    {"t": "LEGO Pokémon - Rayquaza", "preco": 699.0, "loja": "Amazon", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16095"},
-    {"t": "LEGO Game Boy", "preco": 329.0, "loja": "Amazon", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16096"},
-    {"t": "Canecas Super Mario", "preco": 45.0, "loja": "Shopee", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16098"},
-    {"t": "The Legend of Zelda: Ocarina of Time (Capa FOIL)", "preco": 443.0, "loja": "Amazon", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16099"},
     {"t": "Cronos", "preco": 158.0, "loja": "Amazon", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16101"},
     {"t": "Monitor Gamer Husky Boreal OLED 27", "preco": 2849.0, "loja": "Kabum!", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16102"},
     {"t": "Harvest Moon The Winds Of Anthos", "preco": 137.0, "loja": "Amazon", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16103"},
@@ -16,6 +9,13 @@
     {"t": "The Rogue Prince of Persia", "preco": 139.0, "loja": "Magalu", "d": "2026-12-22", "url": "https://t.me/nintendobarato/16106"},
     {"t": "The Legend of Zelda: Ocarina of Time (Capa FOIL)", "preco": 443.0, "loja": "Amazon", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16108"},
     {"t": "Tomodachi Life: Living the Dream", "preco": 250.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16109"},
-    {"t": "Sushi Striker: The Way of the Sushido", "preco": 88.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16110"}
+    {"t": "Sushi Striker: The Way of the Sushido", "preco": 88.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16110"},
+    {"t": "Joy-Con 2 Azul e Vermelho Claro", "preco": 477.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16113"},
+    {"t": "The Legend of Zelda: Ocarina of Time (Capa NORMAL)", "preco": 311.0, "loja": "Shopee", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16114"},
+    {"t": "Hyrule Warriors: Age Of Calamity Definitive", "preco": 351.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16115"},
+    {"t": "Metroid Ravenous", "preco": 379.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16116"},
+    {"t": "The Legend of Zelda Links Awakening", "preco": 275.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16117"},
+    {"t": "Cyberpunk 2077 Ultimate Edition", "preco": 351.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16119"},
+    {"t": "Pokemon Legends Z-A", "preco": 256.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16120"}
   ]
 }
