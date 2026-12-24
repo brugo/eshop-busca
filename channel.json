@@ -1,10 +1,7 @@
 {
-  "updated": "2026-12-23T18:41:48-03:00",
+  "updated": "2026-12-23T23:57:57-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "The Legend of Zelda: Ocarina of Time (Capa FOIL)", "preco": 443.0, "loja": "Amazon", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16108"},
-    {"t": "Tomodachi Life: Living the Dream", "preco": 250.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16109"},
-    {"t": "Sushi Striker: The Way of the Sushido", "preco": 88.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16110"},
     {"t": "Joy-Con 2 Azul e Vermelho Claro", "preco": 477.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16113"},
     {"t": "The Legend of Zelda: Ocarina of Time (Capa NORMAL)", "preco": 311.0, "loja": "Shopee", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16114"},
     {"t": "Hyrule Warriors: Age Of Calamity Definitive", "preco": 351.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16115"},
@@ -15,6 +12,8 @@
     {"t": "The Legend of Zelda: Ocarina of Time (Capa FOIL)", "preco": 398.0, "loja": "Amazon", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16121"},
     {"t": "Kit 2 Livros - A História dos Videogames", "preco": 99.0, "loja": "Mercado Livre", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16124"},
     {"t": "The Legend Of Zelda: Skyward Sword HD", "preco": 524.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16126"},
-    {"t": "Pro Controller Nintendo Switch 2", "preco": 599.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16127"}
+    {"t": "Pro Controller Nintendo Switch 2", "preco": 599.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16127"},
+    {"t": "Cronos", "preco": 159.0, "loja": "Amazon", "d": "2026-12-24", "url": "https://t.me/nintendobarato/16130"},
+    {"t": "Sonic Racing: CrossWorlds", "preco": 198.0, "loja": "Amazon", "d": "2026-12-24", "url": "https://t.me/nintendobarato/16131"}
   ]
 }
