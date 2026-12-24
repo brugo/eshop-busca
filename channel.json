@@ -1,9 +1,7 @@
 {
-  "updated": "2026-12-24T09:00:13-03:00",
+  "updated": "2026-12-24T18:43:31-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Joy-Con 2 Azul e Vermelho Claro", "preco": 477.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16113"},
-    {"t": "The Legend of Zelda: Ocarina of Time (Capa NORMAL)", "preco": 311.0, "loja": "Shopee", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16114"},
     {"t": "Hyrule Warriors: Age Of Calamity Definitive", "preco": 351.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16115"},
     {"t": "Metroid Ravenous", "preco": 379.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16116"},
     {"t": "The Legend of Zelda Links Awakening", "preco": 275.0, "loja": "Shopee", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16117"},
@@ -14,6 +12,8 @@
     {"t": "The Legend Of Zelda: Skyward Sword HD", "preco": 524.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16126"},
     {"t": "Pro Controller Nintendo Switch 2", "preco": 599.0, "loja": "Amazon", "d": "2026-12-23", "url": "https://t.me/nintendobarato/16127"},
     {"t": "Cronos", "preco": 159.0, "loja": "Amazon", "d": "2026-12-24", "url": "https://t.me/nintendobarato/16130"},
-    {"t": "Sonic Racing: CrossWorlds", "preco": 198.0, "loja": "Amazon", "d": "2026-12-24", "url": "https://t.me/nintendobarato/16131"}
+    {"t": "Sonic Racing: CrossWorlds", "preco": 198.0, "loja": "Amazon", "d": "2026-12-24", "url": "https://t.me/nintendobarato/16131"},
+    {"t": "Tomodachi Life: Living The Dream", "preco": 250.0, "loja": "Mercado Livre", "d": "2026-12-24", "url": "https://t.me/nintendobarato/16132"},
+    {"t": "Kingdom Hearts Collection I-III", "preco": 360.0, "loja": "Amazon", "d": "2026-12-24", "url": "https://t.me/nintendobarato/16134"}
   ]
 }
