@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T18:43:30-03:00",
-  "total": 8763,
+  "updated": "2026-12-24T23:50:26-03:00",
+  "total": 8761,
   "games": [
     {"n": "Among Us", "id": "70010000036098", "p": "SW", "s": "among-us-switch", "reg": 18.5, "cur": 11.99, "pct": 35, "ends": "2027-01-08T23:59:59Z", "rank": 33, "meu": false, "img": "switch/70010000036098/758ab0b61205081da2466386940752c70e0e5ea43bd39e8b9b13eaa455c69b7e"},
     {"n": "Hollow Knight", "id": "70010000003208", "p": "SW", "s": "hollow-knight-switch", "reg": 27.99, "cur": 13.99, "pct": 50, "ends": "2027-01-04T07:59:59Z", "rank": 37, "meu": false, "img": "switch/70010000003208/4643fb058642335c523910f3a7910575f56372f612f7c0c9a497aaae978d3e51"},
