@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-26T17:33:19-03:00",
+  "updated": "2026-12-26T23:05:16-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Kingdom Hearts Collection I-III", "preco": 360.0, "loja": "Amazon", "d": "2026-12-24", "url": "https://t.me/nintendobarato/16134"},
     {"t": "The Rogue Prince of Persia", "preco": 189.0, "loja": "Amazon", "d": "2026-12-26", "url": "https://t.me/nintendobarato/16139"},
     {"t": "Persona 5 Tactica", "preco": 99.0, "loja": "Mercado Livre", "d": "2026-12-26", "url": "https://t.me/nintendobarato/16140"},
     {"t": "Cartão Samsung microSD 256GB Express para Nintendo Switch 2", "preco": 360.0, "loja": "Kabum!", "d": "2026-12-26", "url": "https://t.me/nintendobarato/16142"},
@@ -12,6 +11,10 @@
     {"t": "Super Mario Bros. Wonder", "preco": 268.0, "loja": "Amazon", "d": "2026-12-26", "url": "https://t.me/nintendobarato/16148"},
     {"t": "Tomodachi Life: Living the Dream", "preco": 250.0, "loja": "Amazon", "d": "2026-12-26", "url": "https://t.me/nintendobarato/16149"},
     {"t": "GameSir Nova Lite", "preco": 129.0, "loja": "Amazon", "d": "2026-12-26", "url": "https://t.me/nintendobarato/16151"},
-    {"t": "Wild Guns Reloaded", "preco": 175.0, "loja": "Amazon", "d": "2026-12-26", "url": "https://t.me/nintendobarato/16152"}
+    {"t": "Wild Guns Reloaded", "preco": 175.0, "loja": "Amazon", "d": "2026-12-26", "url": "https://t.me/nintendobarato/16152"},
+    {"t": "Pocky & Rocky Reshrined", "preco": 167.0, "loja": "Amazon", "d": "2026-12-26", "url": "https://t.me/nintendobarato/16153"},
+    {"t": "Gi Joe Operation Blackout", "preco": 99.0, "loja": "Mercado Livre", "d": "2026-12-26", "url": "https://t.me/nintendobarato/16154"},
+    {"t": "Star Trek Prodigy Supernova", "preco": 112.0, "loja": "Amazon", "d": "2026-12-27", "url": "https://t.me/nintendobarato/16155"},
+    {"t": "Yakuza 0 - Director's Cut", "preco": 177.0, "loja": "Amazon", "d": "2026-12-27", "url": "https://t.me/nintendobarato/16156"}
   ]
 }
