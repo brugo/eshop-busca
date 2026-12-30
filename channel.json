@@ -1,9 +1,7 @@
 {
-  "updated": "2026-12-29T19:30:57-03:00",
+  "updated": "2026-12-30T00:08:24-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Little Nightmares 3", "preco": 134.0, "loja": "Mercado Livre", "d": "2026-12-27", "url": "https://t.me/nintendobarato/16179"},
-    {"t": "Metroid Prime 4 Beyond", "preco": 182.0, "loja": "Mercado Livre", "d": "2026-12-27", "url": "https://t.me/nintendobarato/16180"},
     {"t": "Amiibo Samus + E.M.M.I. (Metroid Dread)", "preco": 248.0, "loja": "Amazon", "d": "2026-12-28", "url": "https://t.me/nintendobarato/16185"},
     {"t": "Cronos The New Dawn", "preco": 168.0, "loja": "Amazon", "d": "2026-12-28", "url": "https://t.me/nintendobarato/16187"},
     {"t": "Pokémon TCG: 30th Celebration - Booster Bundle PT-BR", "preco": 183.0, "loja": "Amazon", "d": "2026-12-28", "url": "https://t.me/nintendobarato/16189"},
@@ -12,6 +10,9 @@
     {"t": "Case Nintendo Switch OLED", "preco": 45.0, "loja": "Amazon", "d": "2026-12-29", "url": "https://t.me/nintendobarato/16195"},
     {"t": "Suporte de Jogos de Nintendo Switch", "preco": 25.0, "d": "2026-12-29", "url": "https://t.me/nintendobarato/16196"},
     {"t": "Rainbow Billy The Curse Of The Leviathan", "preco": 69.0, "loja": "Mercado Livre", "d": "2026-12-29", "url": "https://t.me/nintendobarato/16197"},
-    {"t": "Persona 5 Tactica", "preco": 99.0, "loja": "Mercado Livre", "d": "2026-12-29", "url": "https://t.me/nintendobarato/16199"}
+    {"t": "Persona 5 Tactica", "preco": 99.0, "loja": "Mercado Livre", "d": "2026-12-29", "url": "https://t.me/nintendobarato/16199"},
+    {"t": "JSAUX Case para Nintendo Switch 2 com Grip", "preco": 227.0, "loja": "Amazon", "d": "2026-12-29", "url": "https://t.me/nintendobarato/16200"},
+    {"t": "Tomodachi Life: Living the Dream", "preco": 250.0, "loja": "Amazon", "d": "2026-12-30", "url": "https://t.me/nintendobarato/16201"},
+    {"t": "Jogo Puyo Puyo Tetris", "preco": 99.0, "loja": "Mercado Livre", "d": "2026-12-30", "url": "https://t.me/nintendobarato/16202"}
   ]
 }
