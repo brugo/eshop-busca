@@ -1,9 +1,7 @@
 {
-  "updated": "2026-12-30T09:24:47-03:00",
+  "updated": "2026-12-30T19:33:54-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Amiibo Samus + E.M.M.I. (Metroid Dread)", "preco": 248.0, "loja": "Amazon", "d": "2026-12-28", "url": "https://t.me/nintendobarato/16185"},
-    {"t": "Cronos The New Dawn", "preco": 168.0, "loja": "Amazon", "d": "2026-12-28", "url": "https://t.me/nintendobarato/16187"},
     {"t": "Pokémon TCG: 30th Celebration - Booster Bundle PT-BR", "preco": 183.0, "loja": "Amazon", "d": "2026-12-28", "url": "https://t.me/nintendobarato/16189"},
     {"t": "Two Point Museum: Explorer Edition", "preco": 202.0, "loja": "Amazon", "d": "2026-12-28", "url": "https://t.me/nintendobarato/16191"},
     {"t": "Yakuza 0 - Director's Cut", "preco": 177.0, "loja": "Amazon", "d": "2026-12-29", "url": "https://t.me/nintendobarato/16192"},
@@ -13,6 +11,9 @@
     {"t": "Persona 5 Tactica", "preco": 99.0, "loja": "Mercado Livre", "d": "2026-12-29", "url": "https://t.me/nintendobarato/16199"},
     {"t": "JSAUX Case para Nintendo Switch 2 com Grip", "preco": 227.0, "loja": "Amazon", "d": "2026-12-29", "url": "https://t.me/nintendobarato/16200"},
     {"t": "Tomodachi Life: Living the Dream", "preco": 250.0, "loja": "Amazon", "d": "2026-12-30", "url": "https://t.me/nintendobarato/16201"},
-    {"t": "Jogo Puyo Puyo Tetris", "preco": 99.0, "loja": "Mercado Livre", "d": "2026-12-30", "url": "https://t.me/nintendobarato/16202"}
+    {"t": "Jogo Puyo Puyo Tetris", "preco": 99.0, "loja": "Mercado Livre", "d": "2026-12-30", "url": "https://t.me/nintendobarato/16202"},
+    {"t": "Suporte Confortável Joy Con para Nintendo Switch", "preco": 44.0, "loja": "Mercado Livre", "d": "2026-12-30", "url": "https://t.me/nintendobarato/16205"},
+    {"t": "Matchbox Driving Adventures", "preco": 78.0, "loja": "Mercado Livre", "d": "2026-12-30", "url": "https://t.me/nintendobarato/16206"},
+    {"t": "Samba De Amigo Party Central", "preco": 109.0, "loja": "Mercado Livre", "d": "2026-12-30", "url": "https://t.me/nintendobarato/16207"}
   ]
 }
