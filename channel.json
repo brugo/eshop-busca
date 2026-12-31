@@ -1,8 +1,7 @@
 {
-  "updated": "2026-12-31T09:47:45-03:00",
+  "updated": "2026-12-31T19:24:25-03:00",
   "canal": "nintendobarato",
   "posts": [
-    {"t": "Case Nintendo Switch OLED", "preco": 45.0, "loja": "Amazon", "d": "2026-12-29", "url": "https://t.me/nintendobarato/16195"},
     {"t": "Suporte de Jogos de Nintendo Switch", "preco": 25.0, "d": "2026-12-29", "url": "https://t.me/nintendobarato/16196"},
     {"t": "Rainbow Billy The Curse Of The Leviathan", "preco": 69.0, "loja": "Mercado Livre", "d": "2026-12-29", "url": "https://t.me/nintendobarato/16197"},
     {"t": "Persona 5 Tactica", "preco": 99.0, "loja": "Mercado Livre", "d": "2026-12-29", "url": "https://t.me/nintendobarato/16199"},
@@ -16,6 +15,8 @@
     {"t": "Cronos The New Dawn", "preco": 179.0, "loja": "Mercado Livre", "d": "2026-12-30", "url": "https://t.me/nintendobarato/16209"},
     {"t": "Case para Nintendo Switch OLED", "preco": 45.0, "loja": "Amazon", "d": "2026-12-30", "url": "https://t.me/nintendobarato/16210"},
     {"t": "Miracles Paris Under Siege", "preco": 78.0, "loja": "Mercado Livre", "d": "2026-12-31", "url": "https://t.me/nintendobarato/16211"},
-    {"t": "Beyond A Steel Sky", "preco": 109.0, "loja": "Mercado Livre", "d": "2026-12-31", "url": "https://t.me/nintendobarato/16212"}
+    {"t": "Beyond A Steel Sky", "preco": 109.0, "loja": "Mercado Livre", "d": "2026-12-31", "url": "https://t.me/nintendobarato/16212"},
+    {"t": "The Legend of Zelda: Ocarina of Time (Capa Normal)", "preco": 295.0, "loja": "Shopee", "meu": "The Legend of Zelda: Ocarina of Time", "d": "2026-12-31", "url": "https://t.me/nintendobarato/16213"},
+    {"t": "Yu Gi Oh Tag Force Gx", "preco": 319.0, "loja": "Mercado Livre", "d": "2026-12-31", "url": "https://t.me/nintendobarato/16214"}
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T09:47:44-03:00",
-  "total": 8509,
+  "updated": "2026-12-31T19:24:24-03:00",
+  "total": 8668,
   "games": [
     {"n": "Among Us", "id": "70010000036098", "p": "SW", "s": "among-us-switch", "reg": 18.5, "cur": 11.99, "pct": 35, "ends": "2027-01-08T23:59:59Z", "rank": 32, "meu": false, "img": "switch/70010000036098/758ab0b61205081da2466386940752c70e0e5ea43bd39e8b9b13eaa455c69b7e"},
     {"n": "Hollow Knight", "id": "70010000003208", "p": "SW", "s": "hollow-knight-switch", "reg": 27.99, "cur": 13.99, "pct": 50, "ends": "2027-01-04T07:59:59Z", "rank": 38, "meu": false, "img": "switch/70010000003208/4643fb058642335c523910f3a7910575f56372f612f7c0c9a497aaae978d3e51"},
@@ -52,6 +52,7 @@
     {"n": "The Elder Scrolls V: Skyrim Anniversary Edition", "id": "70010000103193", "p": "SW2", "s": "the-elder-scrolls-v-skyrim-anniversary-edition-70010000103193-switch-2", "reg": 299.9, "cur": 149.95, "pct": 50, "ends": "2027-01-04T07:59:59Z", "rank": 174, "meu": false, "img": "switch2/70010000103193/d9fa0e5b90ecb609a8f571e1f33bc58be9a0aa889157a0cb4ec414929b568340"},
     {"n": "Subnautica", "id": "70010000030089", "p": "SW", "s": "subnautica-switch", "reg": 179.9, "cur": 44.97, "pct": 75, "ends": "2027-01-04T07:59:59Z", "rank": 182, "meu": false, "img": "switch/70010000030089/0500a5492e479ace4bdbfcf93048cb4b1464d3c5836a566e9f16f03d4d8b15ba"},
     {"n": "Grand Theft Auto: The Trilogy – The Definitive Edition", "id": "70070000013113", "p": "SW", "s": "grand-theft-auto-the-trilogy-the-definitive-edition-switch", "reg": 349.0, "cur": 115.17, "pct": 67, "ends": "2027-01-06T07:59:59Z", "rank": 185, "meu": false, "img": "switch/70070000013113/05298f2186ad985b8d943597e8fb3df4ad0c79363f7b290ecc38816036f2a49a"},
+    {"n": "eFootball™ Kick-Off!", "id": "70010000113743", "p": "SW2", "s": "efootball-kick-off-switch-2", "reg": 114.9, "cur": 57.45, "pct": 50, "ends": "2027-01-11T07:59:59Z", "rank": 188, "meu": false, "img": "switch2/70010000113743/7b52ae530ba88ab2e7ba96caaddddea52664546c3b9e0d3a1e4b7c42a1052d82"},
     {"n": "PowerWash Simulator 2", "id": "70010000098324", "p": "SW2", "s": "powerwash-simulator-2-switch-2", "reg": 74.9, "cur": 56.17, "pct": 25, "ends": "2027-01-04T07:59:59Z", "rank": 189, "meu": false, "img": "switch2/70010000098324/ecd34507c574e8be94774800a50d47c11f38a03f728dddc45c3daf2583779738"},
     {"n": "Overcooked! 2", "id": "70010000003402", "p": "SW", "s": "overcooked-2-switch", "reg": 133.9, "cur": 33.47, "pct": 75, "ends": "2027-01-08T07:59:59Z", "rank": 191, "meu": false, "img": "switch/70010000003402/057249cf707a2a733c876c0eb453bb018ee6ea09f3aea5c350f4d76f70840d00"},
     {"n": "ASSASSIN’S CREED® THE EZIO COLLECTION", "id": "70010000038691", "p": "SW", "s": "assassins-creed-the-ezio-collection-switch", "reg": 199.95, "cur": 59.95, "pct": 70, "ends": "2027-01-06T07:59:59Z", "rank": 192, "meu": false, "img": "switch/70010000038691/b6a394cabf523eb87c6dcae28d51dbea67991aee95e8de35de15a2b85af59500"},
@@ -60,7 +61,6 @@
     {"n": "MARVEL Cosmic Invasion", "id": "70010000110541", "p": "SW2", "s": "marvel-cosmic-invasion-switch-2", "reg": 160.47, "cur": 96.28, "pct": 40, "ends": "2027-01-04T07:59:59Z", "rank": 205, "meu": false, "img": "switch2/70010000110541/05f9d45579a6333b3648c280c313552d96b639f02285fc369faa0528b2c3921e"},
     {"n": "Mewgenics", "id": "70010000126905", "p": "SW2", "s": "mewgenics-switch-2", "reg": 130.0, "cur": 97.5, "pct": 25, "ends": "2027-01-07T07:59:59Z", "rank": 212, "meu": false, "img": "switch2/70010000126905/5b02c0ff2c66032b2ffb7106be74912d86ebd559e16170c3a90889d8032b92da"},
     {"n": "PowerWash Simulator", "id": "70010000045037", "p": "SW", "s": "powerwash-simulator-switch", "reg": 124.5, "cur": 49.8, "pct": 60, "ends": "2027-01-04T07:59:59Z", "rank": 213, "meu": false, "img": "switch/70010000045037/050db8610fa9593b531cd2b7d563b5115bbe5431ea3db42962da435f70edb39c"},
-    {"n": "DAVE THE DIVER", "id": "70010000060372", "p": "SW", "s": "dave-the-diver-switch", "reg": 99.99, "cur": 54.99, "pct": 45, "ends": "2027-01-04T07:59:59Z", "rank": 215, "meu": false, "img": "switch/70010000060372/e77cbe3c83da8de952bce5bc0f0960092dbc2e08d377f0e082673239322301bb"},
-    {"n": "Stray", "id": "70010000080625", "p": "SW", "s": "stray-switch", "reg": 89.99, "cur": 44.99, "pct": 50, "ends": "2027-01-10T16:59:59Z", "rank": 216, "meu": false, "img": "switch/70010000080625/d8c81b018b2e579aa5c224e635cf5368266ef168c7828e9ae18ad9444158efc4"}
+    {"n": "DAVE THE DIVER", "id": "70010000060372", "p": "SW", "s": "dave-the-diver-switch", "reg": 99.99, "cur": 54.99, "pct": 45, "ends": "2027-01-04T07:59:59Z", "rank": 215, "meu": false, "img": "switch/70010000060372/e77cbe3c83da8de952bce5bc0f0960092dbc2e08d377f0e082673239322301bb"}
   ]
 }
